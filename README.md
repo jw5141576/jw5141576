@@ -1,12 +1,12 @@
-<h2 align="center">Hey there, I'm Jeremy Ouko 👋</h2>
+<h2 align="center">Hey there, I'm Engineer Ouko 👋</h2>
 <p align="center">
   <strong>Software Engineer | Web Developer</strong>
 </p>
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
+  <a href="https://www.linkedin.com/in/engineer-ouko/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://portfolio-two-dun-60.vercel.app/" target="_blank">
+  <a href="https://https://engineer-ouko.vercel.app//" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -16,9 +16,9 @@
 ## 👤 About Me
 I specialize in building impactful digital solutions, with a strong focus on web development and user-centered product experiences. I enjoy turning ideas into fast, responsive, and reliable platforms that help businesses and people work better.
 
-- 🚀 Currently building websites and digital experiences at **Nexus Code**.
+- 🚀 Currently building websites and digital experiences at **Code X Digital**.
 - 🟢 Passionate about sustainable technology, entrepreneurship, and creating scalable systems for growth-focused businesses.
-- 🛠️ Experienced in developing personal portfolios, student portals, and data-driven client solutions.
+- 🛠️ Experienced in developing web applications, android apps, and data-driven client solutions.
 
 ---
 
@@ -51,8 +51,8 @@ I specialize in building impactful digital solutions, with a strong focus on web
 
 ## 🔗 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/jeremy-ouko-b72726248/)
-- 🌐 [Personal Portfolio](https://portfolio-two-dun-60.vercel.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/engineer-ouko/)
+- 🌐 [Personal Portfolio](https://engineer-ouko.vercel.app/)
 
 ---
 
