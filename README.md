@@ -46,6 +46,8 @@ I specialize in building impactful digital solutions, with a strong focus on web
 - **Deployment:**
   <img src="https://img.shields.io/badge/GitHub Pages-000000?logo=githubpages&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/HostAfrica-000000?logo=hostafrica&logoColor=white" alt="Host Africa" />
+
 
 <p align="left">
    
