@@ -44,6 +44,7 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/MongoDB-339933?logo=mongodb&logoColor=white" alt="MongoDB" />
 
 - **Deployment:**
+  <img src="https://img.shields.io/badge/GitHub Pages-000000?logo=githubpages&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
 
 <p align="left">
