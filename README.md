@@ -49,6 +49,12 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/HostAfrica-000000?logo=hostafrica&logoColor=white" alt="Host Africa" />
 
+  - **Tools:**
+  <img src="https://img.shields.io/badge/Git-000000?logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-000000?logo=GitHub&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/ VS Code-000000?logo=vs code&logoColor=white" alt="VS Code" />
+
+
 
 <p align="left">
    
