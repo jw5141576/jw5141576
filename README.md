@@ -50,9 +50,9 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/HostAfrica-000000?logo=icloud&logoColor=white" alt="HostAfrica" />
 
 - **Tools:**
-  <img src="https://img.shields.io/badge/Git-000000?logo=gitb&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Git-000000?logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-000000?logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VSCode-000000?logo=visualstudiocode&logoColor=white" alt="VSCode" />
+  <img src="https://img.shields.io/badge/VSCode-000000?logo=vscode&logoColor=white" alt="VSCode" />
 
 <p align="left">
    
