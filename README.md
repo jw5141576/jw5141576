@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/engineer-ouko/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://https://engineer-ouko.vercel.app//" target="_blank">
+  <a href="https://engineer-ouko.vercel.app//" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -28,13 +28,13 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-1572B6?logo=python3&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Python-1572B6?logo=python&logoColor=white" alt="Python" />
 
 - **Frameworks:**
   <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Angular-20232A?logo=angular&logoColor=61DAFB" alt="Angular" />
-  <img src="https://img.shields.io/badge/Express.js-20232A?logo=express.js&logoColor=61DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Next.js-20232A?logo=next.js&logoColor=61DAFB" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Express.js-20232A?logo=express&logoColor=61DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Next.js-20232A?logo=nextdotjs&logoColor=61DAFB" alt="Next.js" />
 
 
 - **Runtimes:**
@@ -47,12 +47,12 @@ I specialize in building impactful digital solutions, with a strong focus on web
 - **Deployment:**
   <img src="https://img.shields.io/badge/GitHub Pages-000000?logo=githubpages&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/HostAfrica-000000?logo=hostafrica&logoColor=white" alt="Host Africa" />
+  <img src="https://img.shields.io/badge/HostAfrica-000000?logo=icloud&logoColor=white" alt="Host Africa" />
 
 - **Tools:**
   <img src="https://img.shields.io/badge/Git-000000?logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-000000?logo=GitHub&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/ VS Code-000000?logo=vscode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/ VS Code-000000?logo=visualstudiocode&logoColor=white" alt="VS Code" />
 
 <p align="left">
    
