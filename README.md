@@ -28,31 +28,30 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-1572B6?logo=python&logoColor=white" alt="Python" />
+  <img src="https://shields.io" alt="Python" />
 
 - **Frameworks:**
   <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Angular-20232A?logo=angular&logoColor=61DAFB" alt="Angular" />
-  <img src="https://img.shields.io/badge/Express.js-20232A?logo=express&logoColor=61DAFB" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Next.js-20232A?logo=nextdotjs&logoColor=61DAFB" alt="Next.js" />
-
+  <img src="https://shields.io" alt="Angular" />
+  <img src="https://shields.io" alt="Express.js" />
+  <img src="https://shields.io" alt="Next.js" />
 
 - **Runtimes:**
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://shields.io" alt="Node.js" />
 
 - **Databases:**
-  <img src="https://img.shields.io/badge/PostgreSQL-339933?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-339933?logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+  <img src="https://shields.io" alt="MongoDB" />
 
 - **Deployment:**
-  <img src="https://img.shields.io/badge/GitHub Pages-000000?logo=githubpages&logoColor=white" alt="GitHub Pages" />
+  <img src="https://shields.io" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/HostAfrica-000000?logo=icloud&logoColor=white" alt="Host Africa" />
+  <img src="https://shields.io" alt="Host Africa" />
 
 - **Tools:**
-  <img src="https://img.shields.io/badge/Git-000000?logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-000000?logo=GitHub&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/ VS Code-000000?logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="VS Code" />
 
 <p align="left">
    
