@@ -33,9 +33,9 @@ I specialize in building impactful digital solutions, with a strong focus on web
 
 - **Frameworks:**
   <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://shields.io" alt="Angular" />
-  <img src="https://shields.io" alt="Express.js" />
-  <img src="https://shields.io" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Angular-20232A?logo=angular&logoColor=61DAFB" alt="Angular" />
+  <img src="https://img.shields.io/badge/Express.js-20232A?logo=express&logoColor=61DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Next.js-20232A?logo=nextdotjs&logoColor=61DAFB" alt="Next.js" />
 
 - **Runtimes:**
   <img src="https://shields.io" alt="Node.js" />
