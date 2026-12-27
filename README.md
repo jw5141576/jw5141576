@@ -52,7 +52,7 @@ I specialize in building impactful digital solutions, with a strong focus on web
 - **Tools:**
   <img src="https://img.shields.io/badge/Git-000000?logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-000000?logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Terminal-000000?logo=terminal&logoColor=white" alt="Terminal" />
+  <img src="https://shields.io/badge/Terminal-000000?logo=terminal&logoColor=white" alt="Terminal" />
 
 <p align="left">
    
