@@ -38,7 +38,7 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/Next.js-20232A?logo=nextdotjs&logoColor=61DAFB" alt="Next.js" />
 
 - **Runtimes:**
-  <img src="https://img.shields.io/badge/Node.js-20232A?logo=nodedotjs&logoColor=61DAFB" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Node.js-20232A?logo=node&logoColor=61DAFB" alt="Node.js" />
 
 - **Databases:**
   <img src="https://shields.io" alt="PostgreSQL" />
