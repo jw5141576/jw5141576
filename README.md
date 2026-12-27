@@ -41,8 +41,8 @@ I specialize in building impactful digital solutions, with a strong focus on web
   <img src="https://img.shields.io/badge/Node.js-20232A?logo=node.js&logoColor=61DAFB" alt="Node.js" />
 
 - **Databases:**
-  <img src="https://shields.io" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-20232A?logo=postgresql&logoColor=61DAFB" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-20232A?logo=mongodb&logoColor=61DAFB" alt="MongoDB" />
 
 - **Deployment:**
   <img src="https://shields.io" alt="GitHub Pages" />
